@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Opportunity Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Business Opportunity Analyzer</h1>
+            <p class="subtitle">Discover actionable insights for your small business growth</p>
+        </header>
+
+        <section class="input-section">
+            <label for="businessInput">Describe your business idea or opportunity:</label>
+            <textarea 
+                id="businessInput" 
+                placeholder="Example: I run a local coffee shop and noticed many customers asking for dairy-free options. I'm considering adding oat milk and almond milk to my menu..."
+                rows="6"
+            ></textarea>
+        </section>
+
+        <section class="results-section">
+            <div class="results-grid">
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>Market Potential</h3>
+                    <div class="score" id="marketScore">-</div>
+                    <p class="description" id="marketDesc">Enter your business opportunity above to see insights</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">💰</div>
+                    <h3>Investment Level</h3>
+                    <div class="score" id="investmentScore">-</div>
+                    <p class="description" id="investmentDesc">Waiting for input...</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Speed to Market</h3>
+                    <div class="score" id="speedScore">-</div>
+                    <p class="description" id="speedDesc">Waiting for input...</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Risk Assessment</h3>
+                    <div class="score" id="riskScore">-</div>
+                    <p class="description" id="riskDesc">Waiting for input...</p>
+                </div>
+            </div>
+
+            <div class="action-steps">
+                <h2>Recommended Action Steps</h2>
+                <div id="actionsList" class="actions-list">
+                    <p class="placeholder">Your personalized action steps will appear here once you describe your opportunity.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
